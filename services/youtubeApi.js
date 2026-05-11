@@ -1,5 +1,5 @@
 const YOUTUBE_API_BASE = "https://www.googleapis.com/youtube/v3";
-const YOUTUBE_API_KEY = "AIzaSyAoeZO8qIe_IYFx910qpFvbsRsLoapC78s";
+const YOUTUBE_API_KEY = "";
 const RESPONSE_CACHE_TTL_MS = 10 * 60 * 1000;
 const RESPONSE_CACHE_MAX = 80;
 const responseCache = new Map();
